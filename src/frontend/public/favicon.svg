@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Large AI sparkle star -->
+  <path d="M13 3L15.2 9.8L22 12L15.2 14.2L13 21L10.8 14.2L4 12L10.8 9.8L13 3Z" fill="#F97316"/>
+  <!-- Small AI sparkle star -->
+  <path d="M24 18L25.4 21.6L29 23L25.4 24.4L24 28L22.6 24.4L19 23L22.6 21.6L24 18Z" fill="#F97316"/>
+</svg>
